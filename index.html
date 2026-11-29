@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mel Casey — Product Designer</title>
+  <meta name="description" content="Mel Casey is a product designer based in Melbourne, most recently at Canva.">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon/favicon-96x96.png">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <!-- Share preview (Slack, LinkedIn, iMessage…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mel Casey — Product Designer">
+  <meta property="og:description" content="Mel Casey is a product designer based in Melbourne, most recently at Canva.">
+  <meta property="og:image" content="https://melcasey.com/images/share.jpg">
+  <meta property="og:url" content="https://melcasey.com/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1b1a1c">
+  <link rel="preload" href="fonts/heading.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/body-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><span class="band"></span><span class="band band--soft"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar reveal">
+    <div class="topbar__meta">
+        <button class="clock" type="button" aria-describedby="tz-tip">
+          <span id="clock">—</span>
+          <span class="tip" id="tz-tip" role="tooltip">
+            <span class="tip__place"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M8 15.2c.3 0 .6-.12.8-.34C10.4 13.2 13 10 13 6.6A5 5 0 0 0 3 6.6c0 3.4 2.6 6.6 4.2 8.26.2.22.5.34.8.34Zm0-6.6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>Melbourne, Aus</span>
+            <span class="tip__diff" id="tz-diff"></span>
+          </span>
+        </button>
+    </div>
+
+    <!-- Nav (styled after berryreader.com) -->
+    <nav class="nav" aria-label="Main">
+      <div class="nav__bar">
+        <a class="nav__link" href="#work">Work</a>
+        <a class="nav__link" href="#about">About</a>
+        <!-- Contact: a hover dropdown in the same style as the time tooltip -->
+        <div class="contact">
+          <button class="nav__contact" type="button" aria-expanded="false" aria-controls="contact-tip">Contact</button>
+          <div class="contact__tip" id="contact-tip">
+            <a href="mailto:melcasey0@gmail.com"><span>Email</span></a>
+            <a href="https://www.linkedin.com/in/melcasey" target="_blank" rel="noopener"><span>LinkedIn</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page" id="top">
+    <section class="hero">
+      <h1 class="hero__title">Hi, I'm Mel, a product designer creating delightful experiences that solve real problems – most recently at Canva.</h1>
+      <p class="hero__sub reveal"><span class="beacon" aria-hidden="true"></span>Open to opportunities</p>
+    </section>
+
+    <main class="col">
+      <section class="block" id="work">
+        <h2 class="label reveal">Recent work</h2>
+        <ol class="list work__list">
+          <li class="row reveal" data-img="images/stylematch.jpg" data-aspect="1.526">
+            <button class="row__head" type="button" aria-expanded="false">
+              <span class="row__date">2025–26</span>
+              <span class="row__title">AI-Powered Content</span>
+              <span class="row__meta">Canva</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel"><div class="row__panel-inner">
+              <div class="row__media"><img src="images/stylematch.jpg" alt="Style Match in the Canva editor" loading="lazy"></div>
+              <h3 class="row__headline">Helping millions of Canva users turn their imagination into reality</h3>
+              <p class="row__desc">I led the vision and design for a suite of style-based features that help people generate high-quality images and designs without advanced prompting. The flagship, Style Match, launched <a href="https://www.youtube.com/live/gnqOzxpWHNA?si=4aocUmbpIyUoOIVb&amp;t=2494" target="_blank" rel="noopener">on stage</a> in 2025 and grew to 12M+ monthly active users.</p>
+              <div class="row__links"><a class="ilink" href="https://www.canva.com/design-school/resources/style-match" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg><span class="ilink__label">Style Match</span></a></div>
+            </div></div>
+          </li>
+          <li class="row reveal" data-img="images/phone-checkin.png" data-aspect="0.462">
+            <button class="row__head" type="button" aria-expanded="false">
+              <span class="row__date">2023–24</span>
+              <span class="row__title">Inspections in Ignite</span>
+              <span class="row__meta">REA</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel"><div class="row__panel-inner">
+              <div class="row__media row__media--pair"><img src="images/phone-checkin.png" alt="Inspection check-in notification on a phone" loading="lazy"><video src="images/phone-inspectionflow.mp4" muted loop playsinline preload="none" aria-label="Inspection flow in Ignite"></video></div>
+              <h3 class="row__headline">Connecting IRL and digital workflows</h3>
+              <p class="row__desc">To help property professionals process leads and applications from the road instead of waiting to get back to a desk, I designed REA's first inspection tool from the ground up. By connecting open homes with the office, Ignite syncs their workflows to start moving people through the property journey from the moment they walk through the door.</p>
+              <div class="row__links"><a class="ilink" href="https://customer.realestate.com.au/inspections-in-ignite/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg><span class="ilink__label">Inspections in Ignite</span></a></div>
+            </div></div>
+          </li>
+          <li class="row reveal" data-img="images/application.jpg" data-aspect="1.079">
+            <button class="row__head" type="button" aria-expanded="false">
+              <span class="row__date">2021–23</span>
+              <span class="row__title">Rental Applications</span>
+              <span class="row__meta">REA</span>
+              <span class="row__toggle" aria-hidden="true"></span>
+            </button>
+            <div class="row__panel"><div class="row__panel-inner">
+              <div class="row__media"><img src="images/application.jpg" alt="Rental application with a completed Renter Profile" loading="lazy"></div>
+              <h3 class="row__headline">Getting tenants into the right property faster</h3>
+              <p class="row__desc">I helped simplify rental applications for tenants and property managers on realestate.com.au, making it quicker and easier to both apply and process applications so tenants could move in faster.</p>
+              <div class="row__links"><a class="ilink" href="https://www.realestate.com.au/rent/rental-applications" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg><span class="ilink__label">Renter Profile</span></a><a class="ilink" href="https://customer.realestate.com.au/residential/rental-applications-in-ignite/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg><span class="ilink__label">Rental Applications in Ignite</span></a></div>
+            </div></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Writing -->
+      <section class="block" id="writing">
+        <h2 class="label reveal">Writing</h2>
+        <ol class="list writing__list">
+          <li class="row reveal">
+            <a class="row__head" href="https://melwords.substack.com/p/ai-prototypes-are-the-new-wireframes" target="_blank" rel="noopener">
+              <span class="row__date">Dec 2025</span>
+              <span class="row__title">AI prototypes are the new wireframes<span class="date row__pub">Substack</span></span>
+              <span class="row__meta"><svg class="row__arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+            </a>
+          </li>
+          <li class="row reveal">
+            <a class="row__head" href="https://medium.com/design-bootcamp/context-setting-for-product-designers-f48b1d02c0f" target="_blank" rel="noopener">
+              <span class="row__date">Jul 2023</span>
+              <span class="row__title">Context setting for product designers<span class="date row__pub">Bootcamp</span></span>
+              <span class="row__meta"><svg class="row__arrow" viewBox="0 0 16 16" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6"/></svg></span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block about" id="about" data-img="images/portrait.jpg">
+        <h2 class="label reveal">About</h2>
+        <div class="about__media polaroid" aria-hidden="true"><div class="polaroid__photo"><img src="images/portrait.jpg" alt="" width="752" height="920"><span class="polaroid__fx"></span></div></div>
+        <div class="prose">
+          <p class="reveal">I'm a product designer based in Melbourne with over 10 years of experience across agencies and market-leading products.</p>
+          <p class="muted reveal">What I love most about my job is working with teams of empathetic people to solve complex and ambiguous problems, making things feel simple and intuitive for the people they impact most.</p>
+          <p class="muted reveal">While I studied design at university, I originally found my way into this world through the joy of using code to bring my interactive ideas to life. Today, I use vibe coded prototypes to make ideas tangible as early as possible, testing concepts with real people to ensure the final product in the hands of our users is as well crafted as it is functional.</p>
+          <p class="muted reveal">Outside of work, I'm usually spending time with my partner and dog, silversmithing in the garage, or alternating between reading and writing.</p>
+        </div>
+      </section>
+
+      <!-- Experience: swipeable carousel -->
+      <section class="block xp" id="experience" aria-roledescription="carousel" aria-label="Experience">
+        <h2 class="label reveal">Experience</h2>
+        <div class="xp__viewport" tabindex="0">
+          <ol class="xp__track">
+            <li class="xp__card reveal">
+              <div class="xp__top"><span class="xp__co">Canva</span><span class="date">2024–26</span></div>
+              <p class="xp__role">Senior Product Designer</p>
+              <p class="xp__desc">I led product design for teams working on how people search, browse, and create elements inside the editor, from core discovery experiences through to AI-powered features. I then joined the Video team where I made it easier for people to go from template to publish.</p>
+            </li>
+            <li class="xp__card reveal">
+              <div class="xp__top"><span class="xp__co">REA Group</span><span class="date">2021–24</span></div>
+              <p class="xp__role">Product Designer</p>
+              <p class="xp__desc">I led product design for two teams, primarily working on the customer SaaS platform Ignite to speed up agent workflows, as well as on better rental applications for users on realestate.com.au.</p>
+            </li>
+            <li class="xp__card reveal">
+              <div class="xp__top"><span class="xp__co">Bliss</span><span class="date">2017–21</span></div>
+              <p class="xp__role">Senior UX/UI Designer</p>
+              <p class="xp__desc">I led design and strategy for a variety of government, health, education, and not-for-profit clients across web and mobile including The University of Melbourne, the National Museum of Australia, and Nintendo Australia.</p>
+            </li>
+          </ol>
+        </div>
+        <div class="xp__foot reveal">
+          <div class="xp__dots" aria-label="Carousel position"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <nav class="footer__links reveal">
+        <a href="mailto:melcasey0@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/melcasey" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://adplist.org/mentors/mel-casey" target="_blank" rel="noopener">ADPList</a>
+      </nav>
+
+      <!-- Currently reading (like a "now playing" widget). Click the book to see the rest. -->
+      <div class="reading reveal" id="reading" hidden>
+        <ol class="reading__list" id="reading-list" aria-label="Also reading"></ol>
+        <button class="reading__book reading__now" id="reading-now" type="button" aria-expanded="false" aria-controls="reading-list"></button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Project hover preview (desktop) -->
+  <figure class="peek">
+    <div class="peek__frame">
+      <div class="peek__media"></div>
+    </div>
+    <figcaption class="peek__cap">
+      <h3 class="peek__title"></h3>
+      <p class="peek__desc"></p>
+      <div class="peek__links"></div>
+    </figcaption>
+  </figure>
+
+  <!-- Cursor follower (from melcasey.com) -->
+  <svg class="cursor" width="50" height="50" viewBox="0 0 50 50" aria-hidden="true"><circle class="cursor__inner" cx="25" cy="25" r="6.25"></circle></svg>
+
+  <script src="bg.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+name: Deploy
+
+# Publishes the site to GitHub Pages on every push, and once a day
+# refreshes the "Currently reading" books from Goodreads first.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 20 * * *" # daily, ~6–7am Melbourne
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 20
+      - name: Refresh currently reading
+        continue-on-error: true # a Goodreads hiccup should never block a deploy
+        env:
+          GOODREADS_USER_ID: ${{ vars.GOODREADS_USER_ID || '18822228' }}
+        run: |
+          node scripts/update-reading.mjs
+          git diff --quiet -- reading.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add reading.json
+          git commit -m "Update currently reading"
+          git push
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v5

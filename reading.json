@@ -1,0 +1,24 @@
+{
+  "updated": "2026-11-28T01:30:00.000Z",
+  "shelf": "https://www.goodreads.com/review/list/18822228?shelf=currently-reading",
+  "books": [
+    {
+      "title": "Fruit Fly",
+      "author": "Josh Silver",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1774327034l/243596291._SX240_.jpg",
+      "url": "https://www.goodreads.com/book/show/243596291-fruit-fly"
+    },
+    {
+      "title": "Coventry: Essays",
+      "author": "Rachel Cusk",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1581106080l/41940257._SX240_.jpg",
+      "url": "https://www.goodreads.com/book/show/41940257-coventry"
+    },
+    {
+      "title": "Ship of Destiny",
+      "author": "Robin Hobb",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654640121l/45102._SX240_.jpg",
+      "url": "https://www.goodreads.com/book/show/45102.Ship_of_Destiny"
+    }
+  ]
+}
