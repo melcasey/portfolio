@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-01T09:19:57.120Z",
+  "updated": "2026-12-02T16:00:36.687Z",
   "shelf": "https://www.goodreads.com/review/list/18822228?shelf=currently-reading",
   "books": [
+    {
+      "title": "Cleopatra and Frankenstein",
+      "author": "Coco Mellors",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1698331829l/60784819._SX240_.jpg",
+      "url": "https://www.goodreads.com/book/show/60784819-cleopatra-and-frankenstein"
+    },
     {
       "title": "Coventry: Essays",
       "author": "Rachel Cusk",
@@ -13,12 +19,6 @@
       "author": "Robin Hobb",
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654640121l/45102._SX240_.jpg",
       "url": "https://www.goodreads.com/book/show/45102.Ship_of_Destiny"
-    },
-    {
-      "title": "The Unicorn Hunters",
-      "author": "Katherine Arden",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761163138l/241125269._SX240_.jpg",
-      "url": "https://www.goodreads.com/book/show/241125269-the-unicorn-hunters"
     }
   ]
 }
