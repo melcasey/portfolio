@@ -1,24 +1,5 @@
 {
-  "updated": "2026-12-11T10:04:11.497Z",
+  "updated": "2026-12-15T14:56:54.178Z",
   "shelf": "https://www.goodreads.com/review/list/18822228?shelf=currently-reading",
-  "books": [
-    {
-      "title": "Coventry: Essays",
-      "author": "Rachel Cusk",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1581106080l/41940257._SX240_.jpg",
-      "url": "https://www.goodreads.com/book/show/41940257-coventry"
-    },
-    {
-      "title": "Ship of Destiny",
-      "author": "Robin Hobb",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654640121l/45102._SX240_.jpg",
-      "url": "https://www.goodreads.com/book/show/45102.Ship_of_Destiny"
-    },
-    {
-      "title": "The Unicorn Hunters",
-      "author": "Katherine Arden",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761163138l/241125269._SX240_.jpg",
-      "url": "https://www.goodreads.com/book/show/241125269-the-unicorn-hunters"
-    }
-  ]
+  "books": []
 }
